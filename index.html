@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Сдано — трекер сессии для студентов</title>
+<meta name="description" content="Сдано собирает дедлайны, разбивает задания на шаги и превращает закрытые хвосты в XP. Бесплатно: 3 дисциплины и 10 заданий. Без регистрации.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Сдано — сдал и свободен">
+<meta property="og:description" content="AI-трекер сессии для студентов: дедлайны, планы, XP и ачивки. Начни бесплатно, без регистрации.">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:image" content="og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f2eee3">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="base.css">
+<script src="config.js" defer></script>
+<script src="landing.js" defer></script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="site-head-in">
+    <a class="logo" href="index.html"><span class="logo-mark">✓</span> СДАНО</a>
+    <nav class="site-nav" aria-label="Разделы">
+      <a href="#problem">Зачем</a>
+      <a href="#how">Как работает</a>
+      <a href="#features">Фичи</a>
+      <a href="#pricing">Цены</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn sm" href="app.html">Открыть трекер</a>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="hero-badge"><span class="dot"></span> бета · сделано студентом</div>
+      <h1>Сдал —<br>и <span class="hl">свободен</span></h1>
+      <p class="hero-sub">
+        Сдано собирает дедлайны в одном месте, режет задания на шаги и превращает
+        закрытые хвосты в XP. Без таблиц, без регистрации, без «я всё успею».
+      </p>
+      <div class="hero-cta">
+        <a class="btn" href="app.html">Собрать свои дедлайны →</a>
+        <a class="btn ghost" href="#how">Как это работает</a>
+      </div>
+      <div class="hero-note">
+        <span>3 дисциплины бесплатно</span>
+        <span>данные в браузере</span>
+        <span>без карты</span>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="sticker sticker-1">+40 XP</div>
+      <div class="mock">
+        <div class="mock-top">
+          <span>Сегодня · 3 задачи</span>
+          <span class="mock-dots"><i></i><i></i><i></i></span>
+        </div>
+        <div class="mock-task">
+          <span class="mock-check"></span>
+          <div>
+            <div class="mock-title">Эссе по «Федону»</div>
+            <div class="mock-meta">Философия · до 17 дек</div>
+          </div>
+          <span class="mock-xp">+60</span>
+        </div>
+        <div class="mock-task done">
+          <span class="mock-check">✓</span>
+          <div>
+            <div class="mock-title">Презентация к семинару</div>
+            <div class="mock-meta">Педагогика · готово</div>
+          </div>
+          <span class="mock-xp">+40</span>
+        </div>
+        <div class="mock-task">
+          <span class="mock-check"></span>
+          <div>
+            <div class="mock-title">Тест в Moodle</div>
+            <div class="mock-meta">Экономика · без даты</div>
+          </div>
+          <span class="mock-xp">+20</span>
+        </div>
+        <div class="mock-ai">
+          <span class="ai-ic">🧠</span>
+          <div><b>План на неделю готов</b><span>6 шагов · 2,5 часа · с чего начать сегодня</span></div>
+        </div>
+      </div>
+      <div class="sticker sticker-2">до дедлайна 16 дней</div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Эссе <i>·</i> Зачёт <i>·</i> Курсовая <i>·</i> Презентация <i>·</i> Лабы <i>·</i> Сессия <i>·</i> Дедлайн <i>·</i></span>
+    <span>Эссе <i>·</i> Зачёт <i>·</i> Курсовая <i>·</i> Презентация <i>·</i> Лабы <i>·</i> Сессия <i>·</i> Дедлайн <i>·</i></span>
+  </div>
+</div>
+
+<section class="section" id="problem">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="kicker">проблема</div>
+      <h2>Сессия не про сложность. Она про память.</h2>
+      <p class="section-sub">Ты не ленивый. Просто дедлайны живут в пяти чатах, а план — в голове, которая в 23:40 работает не лучше всех.</p>
+    </div>
+    <div class="problem-grid">
+      <article class="card problem reveal">
+        <div class="num">01</div>
+        <h3>Дедлайны в пяти чатах</h3>
+        <p>В одном чате дата, в другом файл, в третьем «перенесли». А в Moodle вообще висит что-то с прошлой недели.</p>
+      </article>
+      <article class="card problem reveal">
+        <div class="num">02</div>
+        <h3>«Начну завтра»</h3>
+        <p>Завтра — это 23:40 накануне. Не потому что ты плохой, а потому что непонятно, с чего начать.</p>
+      </article>
+      <article class="card problem reveal">
+        <div class="num">03</div>
+        <h3>Паника вместо плана</h3>
+        <p>Открываешь задание — и вместо шагов видишь стену. Мозг выбирает TikTok. Это не слабость, это перегруз.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="how" style="padding-top:20px">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="kicker">как это работает</div>
+      <h2>Три шага до «сдал».</h2>
+    </div>
+    <div class="steps">
+      <article class="card step reveal">
+        <div class="step-num">1</div>
+        <h3>Собери</h3>
+        <p>Добавь дисциплины и дедлайны. Две минуты — и всё, что горит, уже на одном экране.</p>
+      </article>
+      <article class="card step reveal">
+        <div class="step-num">2</div>
+        <h3>Разбей</h3>
+        <p>AI или бесплатный локальный план превращает «эссе» в шесть конкретных шагов по дням.</p>
+      </article>
+      <article class="card step reveal">
+        <div class="step-num">3</div>
+        <h3>Закрой</h3>
+        <p>Отмечай шаги, получай XP и ачивки. Смотри, как список хвостов становится короче.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="features" style="padding-top:20px">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="kicker">что внутри</div>
+      <h2>Всё, чтобы не тонуть.</h2>
+    </div>
+    <div class="features">
+      <article class="card feature pro reveal">
+        <div class="ficon">🧠</div>
+        <h3>AI-план <span style="font-size:10px;letter-spacing:.1em;border:1.5px solid var(--lime);border-radius:99px;padding:2px 7px;vertical-align:2px">PRO</span></h3>
+        <p>Разбирает задание на шаги и раскладывает по дням с оценкой времени. Не пишет за тебя — думаешь ты.</p>
+      </article>
+      <article class="card feature reveal">
+        <div class="ficon">⏳</div>
+        <h3>Дедлайн-радар</h3>
+        <p>Сколько дней до ближайшей сдачи — на экране всегда. Без открывания пяти вкладок.</p>
+      </article>
+      <article class="card feature reveal">
+        <div class="ficon">🏆</div>
+        <h3>XP и ачивки</h3>
+        <p>За закрытые задания, а не за прокрастинацию. Стрик, уровни, «ночной дожор» и другие.</p>
+      </article>
+      <article class="card feature reveal">
+        <div class="ficon">📅</div>
+        <h3>Экспорт в календарь</h3>
+        <p>Один файл .ics — и дедлайны в Google Calendar или Apple Calendar. Pro-фича.</p>
+      </article>
+      <article class="card feature reveal">
+        <div class="ficon">🔒</div>
+        <h3>Без регистрации</h3>
+        <p>Открыл — уже работает. Данные не уходят на сервер, всё лежит в твоём браузере.</p>
+      </article>
+      <article class="card feature reveal">
+        <div class="ficon">📱</div>
+        <h3>На телефоне</h3>
+        <p>Одна колонка, крупные кнопки. Можно добавить на домашний экран и открывать как приложение.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:20px">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="kicker">честно</div>
+      <h2>Чем это лучше заметок.</h2>
+    </div>
+    <div class="compare reveal">
+      <div class="compare-row head">
+        <div></div>
+        <div>Notion / заметки</div>
+        <div class="us">Сдано</div>
+      </div>
+      <div class="compare-row">
+        <div>Настроить под себя</div>
+        <div class="no">полдня и шаблоны</div>
+        <div class="yes">2 минуты</div>
+      </div>
+      <div class="compare-row">
+        <div>План, с чего начать</div>
+        <div class="no">придумай сам</div>
+        <div class="yes">готовый на неделю</div>
+      </div>
+      <div class="compare-row">
+        <div>Мотивация</div>
+        <div class="no">галочка</div>
+        <div class="yes">XP, ачивки, стрик</div>
+      </div>
+      <div class="compare-row">
+        <div>Где данные</div>
+        <div class="no">в чужом облаке</div>
+        <div class="yes">в твоём браузере</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="pricing" style="padding-top:20px">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="kicker">цены</div>
+      <h2>Бесплатно — уже полезно.</h2>
+      <p class="section-sub">Free хватает на пару предметов и спокойный старт. Pro — когда сессия идёт в комплекте с работой.</p>
+    </div>
+    <div class="pricing">
+      <article class="card price-card price-free reveal">
+        <h3>Free</h3>
+        <div class="price"><b>0</b><span>₽ навсегда</span></div>
+        <p class="price-note">без карты и регистрации</p>
+        <ul class="price-list">
+          <li>3 дисциплины</li>
+          <li>10 заданий</li>
+          <li>дедлайн-радар</li>
+          <li>XP, уровни, ачивки</li>
+          <li>локальный план по заданию</li>
+        </ul>
+        <a class="btn ghost wide" href="app.html">Начать бесплатно</a>
+      </article>
+
+      <article class="card price-card price-pro reveal">
+        <span class="pro-badge">pro</span>
+        <h3>Pro</h3>
+        <div class="toggle" role="group" aria-label="Период оплаты">
+          <button type="button" class="on" data-plan="month">Месяц</button>
+          <button type="button" data-plan="term">Семестр</button>
+        </div>
+        <div class="price"><b data-price-pro>199</b><span data-period>₽ / месяц</span></div>
+        <p class="price-note" data-price-note>отменить можно в любой момент</p>
+        <ul class="price-list">
+          <li>без лимитов на дисциплины и задания</li>
+          <li>AI-планы по заданию и на неделю</li>
+          <li>экспорт в календарь (.ics)</li>
+          <li>приоритетная поддержка</li>
+          <li>все будущие Pro-фичи</li>
+        </ul>
+        <a class="btn wide" href="app.html?upgrade=1" data-pro-cta>Попробовать Pro</a>
+      </article>
+    </div>
+    <p class="pricing-note reveal">Оплата через ЮKassa подключается на этапе запуска. Пока Pro можно включить по промокоду — он придёт первым бета-тестерам.</p>
+  </div>
+</section>
+
+<section class="section" id="faq" style="padding-top:20px">
+  <div class="wrap narrow">
+    <div class="section-head reveal">
+      <div class="kicker">вопросы</div>
+      <h2>Коротко.</h2>
+    </div>
+    <div class="faq">
+      <details class="reveal">
+        <summary>Это же очередной трекер?</summary>
+        <p>Да, трекер. Но с двумя отличиями: он сам разбивает задание на шаги по дням и не требует настройки. Открыл — добавил дедлайн — увидел, что делать сегодня.</p>
+      </details>
+      <details class="reveal">
+        <summary>AI пишет за меня эссе?</summary>
+        <p>Нет. AI собирает план: какие шаги, в каком порядке и когда. Текст, аргументы и выводы остаются твоими — иначе это не обучение, а лотерея на защите.</p>
+      </details>
+      <details class="reveal">
+        <summary>Где хранятся данные?</summary>
+        <p>В localStorage твоего браузера. Без аккаунта и сервера. Можно выгрузить всё в JSON и перенести на другой компьютер. Очистишь историю браузера — данные исчезнут, поэтому делай копию.</p>
+      </details>
+      <details class="reveal">
+        <summary>Что с оплатой?</summary>
+        <p>На этапе запуска подключаем ЮKassa. Pro стоит 199 ₽ в месяц или 990 ₽ за семестр. Первым бета-тестерам выдаём промокод на Pro — чтобы проверить, что фичи реально нужны.</p>
+      </details>
+      <details class="reveal">
+        <summary>Подойдёт для любого вуза?</summary>
+        <p>Да. Дисциплины, типы заданий и даты любые: эссе, тесты, лабы, курсовые, презентации, зачёты. Никаких привязок к Moodle или конкретной программы.</p>
+      </details>
+      <details class="reveal">
+        <summary>А если я всё равно забуду?</summary>
+        <p>Дедлайн-радар всегда показывает ближайшую сдачу, а план на неделю — что делать сегодня. Push-напоминания в бэклоге: сначала проверим, что ядро реально помогает.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="cta-section">
+  <div class="wrap">
+    <div class="cta-box reveal">
+      <div class="cta-sticker left">без<br>регистрации</div>
+      <div class="cta-sticker right">3 дисциплины<br>бесплатно</div>
+      <h2>Хвосты сами не закроются.</h2>
+      <p>Но их можно закрыть по плану, с XP и без ночных паник. Начни с одной дисциплины — этого достаточно.</p>
+      <a class="btn" href="app.html">Открыть Сдано →</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="index.html"><span class="logo-mark">✓</span> СДАНО</a>
+        <p>Трекер сессии для студентов. Дедлайны, планы и немного дофамина.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Продукт</h4>
+          <a href="app.html">Открыть трекер</a>
+          <a href="#pricing">Цены</a>
+          <a href="#faq">FAQ</a>
+        </div>
+        <div class="foot-col">
+          <h4>Документы</h4>
+          <a href="legal.html">Оферта и политика</a>
+          <a href="legal.html#refund">Возвраты</a>
+        </div>
+        <div class="foot-col">
+          <h4>Связь</h4>
+          <a href="mailto:dorogof0@yandex.ru" data-cfg-mail>dorogof0@yandex.ru</a>
+          <a href="legal.html">Реквизиты</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span data-year>2026</span> Сдано · <span data-cfg-legal>ИП Дорогов Владислав Сергеевич</span> · НПД</span>
+      <span>Сделано студентом ПетрГУ · v0.1 beta</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

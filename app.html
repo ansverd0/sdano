@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Сдано — твоя сессия</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f2eee3">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="app.css">
+<script src="config.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body class="app-body">
+
+<header class="app-head">
+  <div class="app-head-in">
+    <a class="logo" href="index.html"><span class="logo-mark">✓</span> СДАНО</a>
+
+    <div class="head-right">
+      <button class="plan-pill" id="planPill" type="button" title="Тариф">free</button>
+      <div class="head-xp" title="Опыт">
+        <span class="head-level" id="headLevel">1</span>
+        <div class="head-xp-body">
+          <b id="headXp">0 XP</b>
+          <i class="head-xp-bar"><span id="headXpFill"></span></i>
+        </div>
+      </div>
+      <button class="icon-btn" id="settingsBtn" type="button" aria-label="Настройки" title="Настройки">⚙</button>
+      <button class="btn sm pro-btn" id="proBtn" type="button">Pro →</button>
+    </div>
+  </div>
+</header>
+
+<main class="app-main">
+
+  <div class="demo-banner" id="demoBanner" hidden>
+    <span>👋 Это пример, чтобы было видно, как всё работает. Лимиты Free те же.</span>
+    <div class="demo-actions">
+      <button class="mini-btn" id="demoClear" type="button">Убрать пример</button>
+      <button class="mini-btn ghost" id="demoHide" type="button">Оставить</button>
+    </div>
+  </div>
+
+  <div class="app-top">
+    <div>
+      <div class="app-kicker">сессия · <span id="todayLabel">декабрь</span></div>
+      <h1>Твои хвосты</h1>
+      <p class="app-sub" id="appSub">Собрал дедлайны — уже молодец. Осталось разбить их на шаги.</p>
+    </div>
+    <div class="app-actions">
+      <button class="btn ghost sm" id="weekPlanBtn" type="button">🧠 План недели</button>
+      <button class="btn sm" id="addTaskBtn" type="button">+ задание</button>
+    </div>
+  </div>
+
+  <div class="stats-row">
+    <div class="stat-card stat-deadline">
+      <span class="stat-kicker">до дедлайна</span>
+      <b id="statDays">—</b>
+      <em id="statDeadline">пока пусто</em>
+    </div>
+    <div class="stat-card stat-xp">
+      <span class="stat-kicker">уровень <b id="statLevel">1</b></span>
+      <strong id="statLevelTitle">Первокурсник</strong>
+      <i class="stat-bar"><span id="statXpFill"></span></i>
+      <em id="statXp">0 / 100 XP</em>
+    </div>
+    <div class="stat-card">
+      <span class="stat-kicker">закрыто</span>
+      <b id="statDone">0 / 5</b>
+      <em id="statDoneSub">заданий</em>
+    </div>
+    <div class="stat-card">
+      <span class="stat-kicker">стрик</span>
+      <b id="statStreak">0</b>
+      <em id="statStreakSub">дней подряд</em>
+    </div>
+  </div>
+
+  <div class="app-grid">
+    <section class="main-col">
+      <div class="col-head">
+        <h2>Дисциплины</h2>
+        <span class="limits-hint" id="limitsHint"></span>
+        <button class="mini-btn" id="addSubjectBtn" type="button">+ дисциплина</button>
+      </div>
+      <div class="subjects" id="subjects"></div>
+
+      <div class="ach-block">
+        <div class="col-head">
+          <h2>Ачивки</h2>
+          <span class="limits-hint" id="achCount">0 / 12</span>
+        </div>
+        <div class="ach-grid" id="achGrid"></div>
+      </div>
+    </section>
+
+    <aside class="side-col">
+      <div class="card focus-box">
+        <div class="box-head"><span class="pulse"></span> что горит <span class="box-hint" id="focusHint"></span></div>
+        <div id="focusList" class="focus-list"></div>
+      </div>
+
+      <div class="pro-box" id="proBox">
+        <div class="pro-box-kicker">Pro</div>
+        <h3>Снять лимиты</h3>
+        <p>AI-планы, экспорт в календарь и сколько угодно дисциплин.</p>
+        <div class="pro-progress" id="proProgress">
+          <span><i id="proSubjBar"></i></span>
+          <span><i id="proTaskBar"></i></span>
+        </div>
+        <button class="btn sm wide" id="proBoxBtn" type="button">Что в Pro</button>
+      </div>
+
+      <div class="data-note">
+        <b>Данные — в этом браузере.</b>
+        <p>Без аккаунта и сервера. Сделай копию в настройках, если чистишь историю.</p>
+        <button class="linkish" id="settingsBtn2" type="button">Открыть настройки →</button>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<div class="app-foot">
+  <div class="app-foot-in">
+    <span>© <span id="footYear">2026</span> Сдано · бета</span>
+    <span><a href="legal.html">Оферта и политика</a> · <a href="index.html">О проекте</a></span>
+  </div>
+</div>
+
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<canvas id="fx"></canvas>
+<div class="modal-root" id="modalRoot" hidden></div>
+<div id="errbox" hidden></div>
+
+<noscript><div style="padding:20px;font-weight:700">Для работы трекера нужен JavaScript.</div></noscript>
+</body>
+</html>
